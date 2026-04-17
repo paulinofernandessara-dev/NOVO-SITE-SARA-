@@ -1,0 +1,148 @@
+ /* Estilo Geral da Pagina */
+ body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e85697; /* Cor de fundo*/
+    margin: 0;
+ }
+ /* menu de navegação */
+ .menu {
+   background-color: #ed3e8d;/* cor de fundo do menu */
+   text-align: right; /*centraliza itens a direita */
+   padding:  15px 0; /* espaço interno */
+   position: fixed; /* Menu fica fixo no topo ao rolar a pagina */
+   width: 100%; /*ocupa toda a largura */
+   top: 0; /* fixa no topo */
+   left: 0;
+   z-index: 10;
+ }
+ .menu ul {
+  list-style: none;/* remove marcadores da lista */
+  margin: 0;
+  padding: 0;
+ }
+ .menu li {
+  display: inline; /*itens lado a lado*/
+  margin: 0 15px; /* Espaço entre os itens */
+ }
+ .menu a {
+  color: rgb(121, 4, 65); /* cor do texto */
+  text-decoration: none; /*remove sublinhado*/
+  font-weight: bold;
+ }
+ .menu a:hover {
+  text-decoration: underline;
+  color: #f49331;
+ }
+ .sobre {
+  background-color: #dc4e84;/*Fundo claro para destacar a seção*/
+  padding: 80px 20px; /*Espaçamento interno da seção */
+ }
+ .container-sobre {
+  display: flex;/* Ativa o FlexBox para alinhar colunas lado a lado */
+  align-items: center; /*alinha verticalmente no centro*/
+  justify-content: center;/* centraliza horizontalmente*/
+  gap: 40px;/* Espaço entre imagem e texto*/
+  flex-wrap: wrap;/* Faz os elementos quebrarem linha em telas 
+  menores (responsivo) */
+ }
+ /* Coluna do texto */
+.sobre-texto {
+    max-width: 600px; /* Limita largura do texto 
+    para melhor leitura */
+}
+/* Estilo do título principal da seção */
+.sobre-texto h2 {
+    color: #fe9b10; /* Cor azul do título */
+    margin-bottom: 20px; /* Espaço abaixo do título */
+    font-size: 2em; /* Tamanho maior do texto */
+}
+/* Subtítulo "Nossos Valores" */
+.sobre-texto h3 {
+    color: #ff9232;
+    margin-top: 30px; /* Espaço acima do subtítulo */
+    margin-bottom: 20px; /* Espaço abaixo do subtítulo */
+}
+/*Container dos cards de valores */
+.valores{
+    display: flex; /* Flexbox para alinhar os cards */
+    flex-wrap: wrap;/*Quebra de linha em telas menores */
+    gap: 20px; /* Espaço entre os cards*/
+}
+/* cada card de valor */
+.valor-card {
+    background-color: rgb(241, 140, 39); /* Fundo Branco para destaque*/
+    padding: 20px; /* Espaço interno do card */
+    border-radius: 10px; /*Bordas arredondadas */
+    flex: 1 1 200px; /* Responsivo: ocupa espaço e se ajusta */
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.499);/*Sombra leve */
+}
+.contato-form {
+    max-width: 600px; /*Largura maxima do formulario*/
+    margin: 80px auto;/*centraliza horizontalmente e da espaço vertical */
+    background-color: rgb(211, 56, 126);
+    padding: 30px;/*Espaçamento interno*/
+    border-radius: 10px; /*Bordinhas arredondadas*/
+    box-shadow: 0 0 10px rgba(248, 56, 142, 0.962); /*Sombra suave*/
+    text-align: left;/*Alinhar textos a esquerda*/
+}
+.contato-form h2{
+    text-align: center;/* titulo centralizado*/
+    margin-bottom: 20px;
+    color: rgb(246, 67, 142);
+}
+.contato-form p {
+    text-align: center;
+    margin-bottom: 5px;
+}
+.contato-form label {
+    display: block;/*cada label em linha separada*/
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.contato-form input,
+.contato-form textarea{
+    width: 100%;/*Ocupa toda a largura do formulario*/
+    padding: 10px 5px; /*Espaço interno */
+    margin-bottom: 20px;/*Espaço entre campos*/
+    border: 1px solid #f18f2d; /*Borda cinza clara*/
+    border-radius: 5px; /*Bordas arredondadas*/
+    font-size: 1em;/*tamanho da fonte*/
+}
+.contato-form button {
+    background-color: #d88a0b;
+    color: rgb(247, 149, 57);
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+footer {
+    background-color:#ea8622 ;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 14px;
+
+}
+.hero {
+    position: relative; /* Necessario para posicionar o conteudo sobre a imagem */
+    width: 100%;
+    height: 50vh; /*Ocupa toda ou parcial altura da tela */
+    overflow: hidden; /* Evita que a imagem ultrapasse a seção */
+
+}
+.hero img { 
+    width: 100%; /* Ocupa toda a largura */
+    height: 100%; /* Ocupa toda a altura da seção */
+    object-fit: cover; /*Cota e ajusta a imagem proporcionalmente */
+}
+/*coluna de imagem*/
+.sobre-imagem img {
+    width: 100%;/* Ocupa toda largura disponivel da coluna*/
+    max-width: 400px; /* Limita o tomanho maximo da imagem */
+    border-radius: 10px; /* Bordas arrendondadas */
+    box-shadow: 0 5px 15px rgba(211, 32, 127, 0.921); /*Sombra leve */
+
+} 
